@@ -1,0 +1,10 @@
+{
+  "scripts": {
+  "start": "concurrently \"npm run server:dev\" \"npm run client\"",
+  "server:dev": "npm run dev --prefix ZohoLeadsManagementDashboard/Backend",
+  "client": "npm run dev --prefix ZohoLeadsManagementDashboard/frontend"
+},
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
